@@ -1,0 +1,13 @@
+name = "RTXLOGP"
+uuid = "452d16cc-a4dd-44a1-ba0a-0550e17a5787"
+authors = ["Yu-Fong Peng <sciphypar@gmail.com>"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
