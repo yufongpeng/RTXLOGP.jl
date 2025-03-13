@@ -3,6 +3,14 @@ uuid = "452d16cc-a4dd-44a1-ba0a-0550e17a5787"
 authors = ["Yu-Fong Peng <sciphypar@gmail.com>"]
 version = "1.0.0-DEV"
 
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+Graphs = "86223c79-3864-5bf0-83f7-82e725a168b6"
+MassSpecChemicals = "a0caa3fb-cd40-4122-b5cb-396daad418a9"
+MolecularGraph = "6c89ec66-9cd8-5372-9f91-fabc50dd27fd"
+Polynomials = "f27b6e38-b328-58d1-80ce-0feddd5e7a45"
+TypedTables = "9d95f2ec-7b3d-5a63-8d20-e2491e220bb9"
+
 [compat]
 julia = "1.10"
 
